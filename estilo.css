@@ -1,3 +1,4 @@
+
 * {
     margin: 0;
     padding: 0;
@@ -52,6 +53,8 @@ nav a:hover {
     color: #e33b45;
 }
 
+/* PORTADA */
+
 .portada {
     min-height: 90vh;
     padding: 80px 10%;
@@ -61,7 +64,7 @@ nav a:hover {
     position: relative;
     background:
         linear-gradient(90deg, #101216 15%, rgba(16,18,22,0.75)),
-        url("imagenes/portada.jpg") center/cover;
+        url("imagenes/portada.png") center/cover;
 }
 
 .contenido {
@@ -113,79 +116,62 @@ h1 {
     opacity: 0.8;
 }
 
+/* SECCIONES */
+
 .seccion {
     padding: 100px 10%;
     min-height: 75vh;
+    text-align: center;
+    scroll-margin-top: 90px;
 }
 
 h2 {
     font-size: 38px;
-    margin-bottom: 40px;
+    margin-bottom: 30px;
 }
 
-.ficha {
-    display: grid;
-    grid-template-columns: 2fr 1fr;
-    gap: 40px;
-    margin-bottom: 40px;
-}
-
-.texto-ficha {
-    background-color: #1b1f25;
-    padding: 35px;
-    border-left: 4px solid #b51f2a;
-}
-
-.texto-ficha h3 {
-    color: #e33b45;
-    margin-bottom: 15px;
-    margin-top: 10px;
-}
-
-.texto-ficha p {
-    color: #cccccc;
-    line-height: 1.8;
-    margin-bottom: 20px;
-}
-
-.datos {
-    background-color: #1b1f25;
-    padding: 30px;
-    border: 1px solid #373c44;
-}
-
-.datos p {
-    padding: 15px 0;
-    border-bottom: 1px solid #373c44;
-    font-size: 13px;
-}
-
-.datos strong {
-    color: #e33b45;
-}
-
-.persecucion {
-    background-color: #171a20;
-    text-align: center;
-}
-
-.persecucion .descripcion {
+.seccion .descripcion {
     margin: 0 auto 35px;
 }
 
+/* INVESTIGACION */
+
+#investigacion {
+    background-color: #101216;
+}
+
+#investigacion .boton {
+    margin-top: 30px;
+}
+
+/* PERSECUCION */
+
+#persecucion {
+    background-color: #171a20;
+}
+
+/* JUEGOS */
+
 .juego {
     width: 100%;
-    max-width: 850px;
+    max-width: 806px;
     margin: auto;
     border: 3px solid #a51e27;
-    background: black;
+    background-color: black;
 }
 
 .juego iframe {
     display: block;
     width: 100%;
-    height: 430px;
     border: none;
+}
+
+#investigacion iframe {
+    aspect-ratio: 800 / 450;
+}
+
+#persecucion iframe {
+    aspect-ratio: 800 / 400;
 }
 
 .ayuda {
@@ -195,16 +181,21 @@ h2 {
     letter-spacing: 2px;
 }
 
+/* PIE DE PAGINA */
+
 footer {
     background-color: #090b0e;
     padding: 25px;
     text-align: center;
-    color: #777;
+    color: #999;
     font-size: 11px;
     letter-spacing: 1px;
 }
 
+/* ADAPTACION A PANTALLAS PEQUEÑAS */
+
 @media (max-width: 700px) {
+
     header {
         flex-direction: column;
         gap: 20px;
@@ -214,23 +205,21 @@ footer {
         gap: 15px;
     }
 
+    nav a {
+        font-size: 12px;
+    }
+
     .sello {
         display: none;
     }
 
-    .ficha {
-        grid-template-columns: 1fr;
-    }
-
     .seccion {
         padding: 70px 6%;
+        scroll-margin-top: 120px;
     }
 
-    .juego iframe {
-        height: 430px;
+    h2 {
+        font-size: 28px;
     }
-}
 
-.juego iframe {
-    height: 500px;
 }
